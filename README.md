@@ -11,8 +11,8 @@ To analyze sample emails for common phishing indicators (spoofed senders, look-a
 - Browser tools
 - Microsoft Word (report documentation)
 
-## What's Included
-- `Phishing_Detection_Awareness_Report.docx` — Full report covering:
+## Report
+- `https://github.com/annujames123455/FUTURE_CS_02/blob/main/Phishing_Detection_Awareness_Report.pdf` — Full report covering:
   - Common phishing techniques
   - Email header analysis basics
   - 4 sample email analyses with classification
